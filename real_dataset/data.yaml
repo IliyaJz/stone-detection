@@ -1,0 +1,8 @@
+path: /Users/macbook/Codes/Puya/real_dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: stone
+
