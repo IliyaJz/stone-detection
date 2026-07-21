@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# YOLO / Training artifacts
+runs/detect/train*/
+runs/detect/predict*/
+# Keep the final best weights if you want them tracked:
+# !runs/detect/train4/weights/best.pt
+
+# Dataset raw files (large)
+real_dataset/
+synthetic_dataset/
+
+# Temporary output images
+output/
+
+# Test images (optional – remove these lines if you want them tracked)
+# *.jpg
+# *.jpeg
+# *.png
+
+# Kivy cache
+.kivy/
